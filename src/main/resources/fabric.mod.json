@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "vampirehelper",
+  "version": "${version}",
+  "name": "Vampire Slayer Helper",
+  "description": "Riftstalker Bloodfiend alerts and Blood Ichor highlights.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.vampirehelper.VampireHelperClient"
+    ]
+  },
+  "mixins": [
+    "vampirehelper.client.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "fabric-api": "*"
+  }
+}
